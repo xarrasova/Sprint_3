@@ -56,7 +56,7 @@ class OnlineSalesRegisterCollector:
                 twenty_percent_tax.append(item)
         for item in twenty_percent_tax:
             total.append(self.__item_price[item])
-        if self.__name_items > 10:
+        if len(self.__name_items) > 10:
             return sum(total) * 0.2 * 0.9
         return sum(total) * 0.2
 
@@ -70,7 +70,7 @@ class OnlineSalesRegisterCollector:
                 ten_percent_tax.append(item)
         for item in ten_percent_tax:
             total.append(self.__item_price[item])
-        if self.__name_items > 10:
+        if len(self.__name_items) > 10:
             return sum(total) * 0.1 * 0.9
         return sum(total) * 0.1
 
